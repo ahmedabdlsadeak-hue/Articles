@@ -1,0 +1,8 @@
+
+{
+  "name": "مقالاتي الذكية - My Smart Articles",
+  "description": "منصة لقراءة المقالات المتنوعة مع ميزة النقاش التفاعلي مع الذكاء الاصطناعي حول محتوى كل مقال.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
